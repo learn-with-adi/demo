@@ -2,3 +2,4 @@ this is my first line in git commit
 this is my second line
 
 this is my second line for second commit
+this is my third line for third commit
